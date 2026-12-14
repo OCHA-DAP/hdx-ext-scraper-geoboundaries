@@ -54,9 +54,9 @@ def get_name_url(url):
 
 def generate_dataset(countryiso3, admin_boundaries, release=None):
     countryname = Country.get_country_name_from_iso3(countryiso3)
-    title = f"{countryname} - Subnational Administrative Boundaries"
+    title = f"{countryname} - geoBoundaries Subnational Administrative Boundaries"
     logger.info(f"Creating dataset: {title}")
-    name = f"{countryiso3.lower()}-subnational-administrative-boundaries"
+    name = f"{countryiso3.lower()}-geoboundaries-subnational-administrative-boundaries"
     dataset = Dataset({"name": name, "title": title})
     try:
         dataset.add_country_location(countryiso3)

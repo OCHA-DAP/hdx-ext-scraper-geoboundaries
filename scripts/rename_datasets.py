@@ -1,7 +1,7 @@
 """
 One-off script to rename existing geoBoundaries datasets from the old slugs
 (geoboundaries-admin-boundaries-for-india, or -for-ind if already ISO3) to
-ind-subnational-administrative-boundaries, which is what the pipeline now generates.
+ind-geoboundaries-subnational-administrative-boundaries, which is what the pipeline now generates.
 Dry run by default; defaults to the stage site. Titles are left for the pipeline
 to update on its next run.
 """
@@ -42,7 +42,9 @@ def main(execute: bool = False, delete_existing_target: bool = False) -> None:
             logger.warning(f"Skipping {old_name}: locations {isos}")
             skipped += 1
             continue
-        new_name = f"{isos[0].lower()}-subnational-administrative-boundaries"
+        new_name = (
+            f"{isos[0].lower()}-geoboundaries-subnational-administrative-boundaries"
+        )
         if new_name == old_name:
             continue
         resources = dataset.get_resources()

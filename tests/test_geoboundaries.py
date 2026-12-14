@@ -85,8 +85,8 @@ class TestGeoBoundaries:
         )
         assert boundarytypes == ["ADM0", "ADM1", "ADM2"]
         assert dataset == {
-            "name": "afg-subnational-administrative-boundaries",
-            "title": "Afghanistan - Subnational Administrative Boundaries",
+            "name": "afg-geoboundaries-subnational-administrative-boundaries",
+            "title": "Afghanistan - geoBoundaries Subnational Administrative Boundaries",
             "groups": [{"name": "afg"}],
             "maintainer": "0ec5ff66-dc01-4087-bb82-1d01f3b1c1ce",
             "owner_org": "8be95204-f453-4b66-a4f6-dbe84cb0bdee",
