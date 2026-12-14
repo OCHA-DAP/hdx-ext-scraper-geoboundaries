@@ -19,6 +19,6 @@ The ISO3 stays first, as in 0001, to follow the HDX naming conventions.
 
 ## Consequences
 
-- Prod datasets (`geoboundaries-admin-boundaries-for-<country>`) must be renamed with `scripts/rename_datasets.py --execute`
-  before the first run, otherwise the pipeline creates duplicates.
+- Prod datasets (`geoboundaries-admin-boundaries-for-<country>`) must be renamed before the first run, using a local one-off script that is not in the repo;
+  otherwise the pipeline creates duplicates.
 - Old URLs are not redirected by HDX.

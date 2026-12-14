@@ -180,3 +180,6 @@ saved_data/
 # Project specific
 saved_data/
 errors.log
+
+# Local one-off scripts (not published)
+scripts/
