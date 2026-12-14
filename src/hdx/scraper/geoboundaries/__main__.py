@@ -24,7 +24,7 @@ from hdx.scraper.geoboundaries.pipeline import (
 logger = logging.getLogger(__name__)
 
 _LOOKUP = "hdx-ext-scraper-geoboundaries"
-_UPDATED_BY_SCRIPT = "HDX Scraper: geoBoundaries"
+_UPDATED_BY_SCRIPT = "GeoBoundaries"
 
 
 def main(start: str = "RESET", only: str = "") -> None:

@@ -27,19 +27,6 @@ jobs:
         run: |
           uv run --frozen python -m hdx.scraper.geoboundaries
 
-      - name: Send mail
-        if: failure()
-        uses: dawidd6/action-send-mail@47af4a10b540781705f283a2cf1a9650713ac795 # v23
-        with:
-          server_address: ${{secrets.HDX_PIPELINE_EMAIL_SERVER}}
-          server_port: ${{secrets.HDX_PIPELINE_EMAIL_PORT}}
-          username: ${{secrets.HDX_PIPELINE_EMAIL_USERNAME}}
-          password: ${{secrets.HDX_PIPELINE_EMAIL_PASSWORD}}
-          subject: "FAILED: ${{github.repository}} run job"
-          body: GitHub Actions run job for ${{github.repository}} failed!
-          to: ${{vars.HDX_PIPELINE_EMAIL_LIST}}
-          from: ${{secrets.HDX_PIPELINE_EMAIL_FROM}}
-
   workflow-keepalive:
     if: github.event_name == 'schedule'
     runs-on: ubuntu-latest
