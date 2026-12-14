@@ -24,7 +24,6 @@ from hdx.scraper.geoboundaries.pipeline import (
 logger = logging.getLogger(__name__)
 
 _LOOKUP = "hdx-ext-scraper-geoboundaries"
-_UPDATED_BY_SCRIPT = "GeoBoundaries"
 
 
 def main(start: str = "RESET", only: str = "") -> None:
@@ -81,7 +80,6 @@ def main(start: str = "RESET", only: str = "") -> None:
                     continue
                 dataset.create_in_hdx(
                     remove_additional_resources=True,
-                    updated_by_script=_UPDATED_BY_SCRIPT,
                     batch=info["batch"],
                 )
                 existing_order = [x["name"] for x in dataset.get_resources()]
